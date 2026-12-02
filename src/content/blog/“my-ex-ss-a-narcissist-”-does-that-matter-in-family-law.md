@@ -1,5 +1,5 @@
 ---
-title: “My ex ss a Narcissist.” Does that matter in Family Law?
+title: “My ex is a Narcissist.” Does that matter in Family Law?
 date: 2026-12-02T13:23:00.000+11:00
 author: Elisa Turco
 hero-image: /uploads/download-2-.jpg
