@@ -2,8 +2,8 @@
 title: "Neurodivergence and Family Law: What autistic and ADHD clients should know"
 date: 2026-12-22T11:37:00.000+11:00
 author: Elisa Turco
-hero-image: /uploads/photo-1763264683444-8d0dcb2ebecf.avif
-thumbnail: /uploads/photo-1763264683444-8d0dcb2ebecf.avif
+hero-image: /uploads/eb64405760528039392e1f8befdde29a.jpg
+thumbnail: /uploads/eb64405760528039392e1f8befdde29a.jpg
 draft: false
 ---
 Family law can be demanding for anyone.
